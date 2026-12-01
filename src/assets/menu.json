@@ -1,0 +1,5 @@
+[
+    { "name": "Cheese burger", "kCal": 600, "lactose": true, "gluten": true, "img": "https://www.hungryjacks.com.au/Upload/HJ/Media/Menu/product/Main/HJD0042_BBQ_Cheeseburger_ALC_WEB_800x600px_2.png" },
+    { "name": "Chicken burger", "kCal": 550, "lactose": false, "gluten": true, "img": "https://cdn-bk-se-ordering.azureedge.net/media/l2zl04kj/fo_1100x1024_gourmet-japanese-katsu-chicken.png" },
+    { "name": "Big back burger", "kCal": 900, "lactose": true, "gluten": true, "img": "https://cdn-bk-se-ordering.azureedge.net/media/4qol044m/fo_1100x1024_whopper.png" }
+  ]
